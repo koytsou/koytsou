@@ -40,4 +40,4 @@ I build full stack web, mobile and AI applications. My thesis, **CampusAI**, is 
 
 ## 📫 Contact
 
-[LinkedIn](https://www.linkedin.com/in/giorgoskoytso) · giorgoskoytso@gmail.com
+[LinkedIn](https://www.linkedin.com/in/giorgoskoytso) · [giorgoskoytso@gmail.com](mailto:giorgoskoytso@gmail.com)
